@@ -7,6 +7,31 @@ This application was tested with real MMEs (lab environment).
 
 <p align="center"><img src="images/eNB.png" width="50%"></p>
 
+
+## C language implementation
+
+The project now provides a native C implementation entry point (`enb_emulator`) with an interactive menu and core runtime state handling.
+
+Build:
+
+```bash
+make
+```
+
+Run:
+
+```bash
+./enb_emulator -i 172.16.168.130 -m 172.16.168.8 -I 001010000000001
+```
+
+Show CLI help:
+
+```bash
+./enb_emulator --help
+```
+
+> Note: this C port currently focuses on the CLI/menu workflow and session state transitions. Signaling and NAS protocol internals from the previous Python implementation are not yet fully ported.
+
 ## Installation
 
 To begin with you will need Python3 / Pip installed and a few other libraries / dependencies.
